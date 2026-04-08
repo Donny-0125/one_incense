@@ -1,0 +1,35 @@
+name: one_incense
+description: A new Flutter project for meditation and focus.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 介面圖示
+  cupertino_icons: ^1.0.8
+  
+  # 音效播放套件
+  audioplayers: ^5.2.1
+  
+  # 本地資料儲存套件 (記錄修行次數)
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 註冊音效資產
+  assets:
+    - assets/bell.mp3
+    - assets/rain.mp3
+    - assets/wind.mp3
+    - assets/muyu.mp3
